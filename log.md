@@ -5,3 +5,4 @@
 - 2026-11-29 | openai-vs-apple | OpenAI Gugat Balik Apple gara-gara 100+ File (POSTED)
 - 2026-11-29 | promo-motion-claude | [PROMO] Bikin Video Motion AI pakai Claude, gratis (POSTED)
 - 2026-11-29 | tidal-hapus-lagu-ai | Tidal Hapus 29 Juta Lagu AI (POSTED)
+- 2026-11-29 | carousel-6-menit-claude | Bikin Carousel cuma 6 Menit pake Claude (POSTED)
