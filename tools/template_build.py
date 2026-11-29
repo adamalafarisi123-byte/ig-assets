@@ -1,134 +1,122 @@
-import asyncio, pathlib
+# TEMPLATE DEFAULT (gaya clean dark + highlight biru, ref @ruangsepri). Contoh lengkap: carousel openai-vs-apple.
+# Pakai: python3 tools/template_build.py <folder-output> [foto-slide1.jpg]  (tanpa foto = placeholder FOTO MENYUSUL)
+# Salin file ini, ganti isi list S (page()/content()), render, cek contact sheet.
+import asyncio, pathlib, sys, base64
 from playwright.async_api import async_playwright
 
-OUT = pathlib.Path(__file__).parent / "out"
-OUT.mkdir(exist_ok=True)
+OUT = pathlib.Path(sys.argv[1]); OUT.mkdir(parents=True, exist_ok=True)
+PHOTO = sys.argv[2] if len(sys.argv) > 2 else None
 TOTAL = 7
+BLUE = "#2563eb"; LIGHT = "#8fb8ff"
 
-CSS = """
-*{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;height:1350px;overflow:hidden;background:#04060c;font-family:'Inter',sans-serif;color:#e9f1ff}
-.s{position:relative;width:1080px;height:1350px;padding:90px 80px;overflow:hidden;
- background:radial-gradient(900px 700px at 85% 0%,rgba(30,120,255,.28),transparent 60%),
- radial-gradient(700px 600px at 0% 100%,rgba(0,200,255,.14),transparent 60%),#04060c}
-.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(80,150,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(80,150,255,.07) 1px,transparent 1px);background-size:60px 60px;mask-image:linear-gradient(180deg,#000 0%,transparent 85%)}
-.top{position:absolute;top:56px;left:80px;right:80px;display:flex;justify-content:space-between;font-family:'DejaVu Sans Mono',monospace;font-size:24px;color:#7fb4ff;letter-spacing:2px}
-.bot{position:absolute;bottom:56px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center;font-family:'DejaVu Sans Mono',monospace;font-size:24px;color:#7fb4ff}
-.handle{color:#e9f1ff;font-family:'Inter';font-weight:700;font-size:28px}
-.swipe{border:2px solid #2f8cff;padding:10px 22px;border-radius:40px;color:#bfe0ff;box-shadow:0 0 20px rgba(47,140,255,.5)}
-.tag{display:inline-block;font-family:'DejaVu Sans Mono',monospace;font-size:26px;color:#04060c;background:#3ad6ff;padding:8px 18px;border-radius:6px;letter-spacing:2px;box-shadow:0 0 30px rgba(58,214,255,.6)}
-h1{font-family:'Anton';font-weight:400;text-transform:uppercase;line-height:.98;letter-spacing:1px}
-.neon{color:#5fb0ff;text-shadow:0 0 18px rgba(47,140,255,.9),0 0 50px rgba(47,140,255,.6)}
-.cyan{color:#3ad6ff;text-shadow:0 0 18px rgba(58,214,255,.8),0 0 45px rgba(58,214,255,.5)}
-.red{color:#ff4d6d;text-shadow:0 0 18px rgba(255,77,109,.7),0 0 45px rgba(255,77,109,.4)}
-p.body{font-size:38px;line-height:1.4;color:#c9d8f0}
-p.body b{color:#fff}
-.src{position:absolute;bottom:120px;left:80px;font-family:'DejaVu Sans Mono',monospace;font-size:19px;color:#5a7399}
-.card{border:1.5px solid rgba(95,176,255,.45);background:linear-gradient(135deg,rgba(47,140,255,.12),rgba(4,6,12,.6));border-radius:22px;padding:34px 38px;box-shadow:0 0 40px rgba(47,140,255,.15) inset}
-.lbl{font-family:'DejaVu Sans Mono',monospace;font-size:22px;color:#7fb4ff;letter-spacing:2px;margin-bottom:10px}
-.val{font-family:'Anton';font-size:58px;text-transform:uppercase}
+CSS = f"""
+*{{margin:0;padding:0;box-sizing:border-box}}
+body{{width:1080px;height:1350px;overflow:hidden;background:#07080b;font-family:'Inter',sans-serif;color:#fff}}
+.s{{position:relative;width:1080px;height:1350px;overflow:hidden;padding:0 80px;
+ background:radial-gradient(1100px 520px at 50% -8%,rgba(37,99,235,.30),transparent 70%),radial-gradient(900px 500px at 50% 108%,rgba(37,99,235,.16),transparent 70%),#07080b}}
+.top{{position:absolute;top:58px;left:80px;right:80px;display:flex;justify-content:space-between;font-size:27px;font-weight:600;color:#d7dae2;z-index:5}}
+.top .n{{color:#8a8f9c;font-weight:500}}
+.lbl{{font-weight:800;font-size:34px;letter-spacing:5px;color:{LIGHT};text-transform:uppercase}}
+.h{{font-weight:800;font-size:112px;letter-spacing:-4px;line-height:1.02}}
+.hl{{display:inline-block;background:{BLUE};font-family:'Lora',serif;font-style:italic;font-weight:700;font-size:118px;line-height:1.12;padding:4px 34px 14px 30px;margin:14px 0 14px -14px;letter-spacing:-1px}}
+.sub{{font-weight:800;font-size:64px;letter-spacing:-2.5px;line-height:1.05}}
+.body{{font-size:36px;line-height:1.4;color:#a3a8b5;margin-top:34px}}
+.body b{{color:#fff;font-weight:600}}
+.list{{margin-top:30px}}
+.row{{display:flex;gap:26px;align-items:baseline;border-top:1.5px solid rgba(255,255,255,.12);padding:20px 0}}
+.row:last-child{{border-bottom:1.5px solid rgba(255,255,255,.12)}}
+.row .k{{font-weight:800;font-size:26px;color:{LIGHT};min-width:36px}}
+.row .t{{font-size:35px;color:#e8eaf0;line-height:1.3}}
+.row .t b{{color:{LIGHT};font-weight:700}}
+.tl{{font-family:'Lora',serif;font-style:italic;font-weight:700;font-size:54px;color:{LIGHT};margin-top:34px}}
+.src{{position:absolute;bottom:64px;left:80px;right:300px;font-size:20px;color:#5d6371;line-height:1.35}}
+.geser{{position:absolute;bottom:60px;right:80px;font-weight:700;font-size:26px;letter-spacing:5px;color:#8a8f9c}}
 """
 
-def frame(n, inner, swipe=True):
-    right = '<span class="swipe">GESER &rarr;</span>' if swipe else '<span class="swipe">SAVE &#9733;</span>'
-    return f"""<html><head><style>{CSS}</style></head><body><div class="s"><div class="grid"></div>
-<div class="top"><span>// AI NEWS</span><span>{n:02d} / {TOTAL:02d}</span></div>
-{inner}
-<div class="bot"><span class="handle">@adamalfarisihehe</span>{right}</div></div></body></html>"""
+def page(n, inner, foot=None):
+    foot = foot if foot is not None else '<div class="geser">GESER &rarr;</div>'
+    return f"""<html><head><style>{CSS}</style></head><body><div class="s">
+<div class="top"><span>@adamalfarisihehe</span><span class="n">{n:02d}/{TOTAL:02d}</span></div>
+{inner}{foot}</div></body></html>"""
 
-slides = []
+def content(n, lbl, h, hl, sub, body, rows, tl, src):
+    r = "".join(f'<div class="row"><span class="k">{i:02d}</span><span class="t">{t}</span></div>' for i, t in enumerate(rows, 1))
+    return page(n, f"""<div style="margin-top:170px">
+<div class="lbl">{lbl}</div>
+<div class="h" style="margin-top:34px">{h}</div>
+<div class="hl">{hl}</div>
+<div class="sub">{sub}</div>
+<p class="body">{body}</p>
+<div class="list">{r}</div>
+<div class="tl">{tl}</div></div>
+<div class="src">Sumber: {src}</div>""")
 
-# 1 HOOK
-slides.append(frame(1, """
-<div style="margin-top:150px"><span class="tag">BREAKING &middot; IPO</span></div>
-<h1 style="font-size:104px;margin-top:40px">Perusahaan di balik<br><span class="neon">Claude</span> baru aja IPO&hellip;</h1>
-<p class="body" style="margin-top:50px">dan langsung dinilai</p>
-<h1 class="cyan" style="font-size:250px;margin-top:6px">$1,2 T</h1>
-<p class="body" style="margin-top:10px;font-size:34px;color:#8fb2df">alias <b>1,2 TRILIUN DOLAR</b>. Kok bisa?</p>
-"""))
+if PHOTO:
+    IMG = base64.b64encode(open(PHOTO, "rb").read()).decode()
+    photo = f'<div style="position:absolute;left:0;top:0;width:1080px;height:940px;background:url(data:image/jpeg;base64,{IMG}) center 25%/cover;filter:brightness(.72) saturate(.85) contrast(1.08)"></div>'
+else:
+    photo = """<div style="position:absolute;left:0;top:0;width:1080px;height:940px;background:radial-gradient(520px 420px at 50% 45%,rgba(37,99,235,.38),transparent 72%),linear-gradient(170deg,#0b1a3d,#070b18 65%,#07080b)">
+<div style="position:absolute;inset:0;background-image:linear-gradient(rgba(143,184,255,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(143,184,255,.10) 1px,transparent 1px);background-size:60px 60px"></div>
+<div style="position:absolute;left:0;right:0;top:380px;text-align:center;font-family:'DejaVu Sans Mono';font-size:30px;letter-spacing:6px;color:#8fb8ff">[ FOTO MENYUSUL ]</div></div>"""
 
-# 2 SIAPA
-slides.append(frame(2, """
-<h1 style="font-size:130px;margin-top:170px">Siapa sih<br><span class="neon">Anthropic?</span></h1>
-<p class="body" style="margin-top:36px">Perusahaan AI yang bikin <b>Claude</b>, saingan langsung ChatGPT.</p>
-<div style="display:grid;gap:26px;margin-top:56px">
- <div class="card"><div class="lbl">BERDIRI</div><div class="val cyan">2021</div></div>
- <div class="card"><div class="lbl">FOUNDER</div><div class="val">Dario &amp; Daniela Amodei</div>
-  <p style="font-size:28px;color:#9fb8dc;margin-top:8px">Kakak-adik, bareng kolega eks-OpenAI</p></div>
+S = []
+# 1 HOOK (foto)
+S.append(page(1, photo + """
+<div style="position:absolute;left:0;top:0;width:1080px;height:960px;background:linear-gradient(180deg,rgba(7,8,11,.9) 0%,rgba(7,8,11,.25) 14%,rgba(7,8,11,0) 30%,rgba(7,8,11,0) 48%,rgba(7,8,11,.8) 78%,#07080b 98%),linear-gradient(0deg,rgba(37,99,235,.12),rgba(37,99,235,.12))"></div>
+<div style="position:absolute;left:70px;right:70px;top:820px;text-align:center">
+ <div class="h" style="font-size:118px">OpenAI Gugat</div>
+ <div class="hl" style="font-size:132px;margin:10px 0 8px">Balik Apple</div>
+ <div class="sub" style="text-align:right;font-size:60px;padding-right:20px">gara-gara 100+ file</div>
 </div>
-"""))
+<div style="position:absolute;left:0;right:0;bottom:60px;text-align:center;font-weight:700;font-size:26px;letter-spacing:5px;color:#8a8f9c">GESER &rarr;</div>
+<div style="position:absolute;left:0;right:0;bottom:112px;text-align:center;font-size:19px;color:#5d6371">Sumber: AFP via Dawn, Latin Times (27&ndash;29 Nov 2026)</div>
+""", foot=""))
 
-# 3 GROWTH
-bars = [("2023","$41 jt",41),("2024","$386 jt",386),("2025","$4,58 M",4585)]
-mx = 4585
-bh = ""
-for yr, lab, v in bars:
-    h = max(16, int(470 * v / mx))
-    bh += f"""<div style="display:flex;flex-direction:column;align-items:center;justify-content:flex-end;width:240px">
-<div style="font-family:Anton;font-size:52px;margin-bottom:14px" class="{'cyan' if v==mx else ''}">{lab}</div>
-<div style="width:200px;height:{h}px;border-radius:14px 14px 4px 4px;background:linear-gradient(180deg,#3ad6ff,#1d5fd6);box-shadow:0 0 40px rgba(47,140,255,.7)"></div>
-<div style="font-family:'DejaVu Sans Mono';font-size:28px;color:#7fb4ff;margin-top:16px">{yr}</div></div>"""
-slides.append(frame(3, f"""
-<h1 style="font-size:110px;margin-top:130px">Pendapatannya<br><span class="neon">naik gila-gilaan</span></h1>
-<p class="body" style="margin-top:24px">Naik <b>100x lebih</b> cuma dalam 2 tahun.</p>
-<div style="display:flex;justify-content:space-between;align-items:flex-end;height:640px;margin-top:20px;padding:0 10px">{bh}</div>
-<div class="src">Sumber: data S-1 Anthropic via CNBC-TV18 / Yahoo Finance</div>
-"""))
+S.append(content(2, "Juli 2026", "Awalnya", "Apple Nuntut", "OpenAI duluan",
+  "Apple gugat OpenAI + <b>2 eks-karyawannya</b> ke pengadilan federal California.",
+  ["Diduga bawa <b>puluhan file rahasia</b> hardware Apple", "Diduga ambil info soal <b>supplier</b> Apple", "Dipakai buat bantu OpenAI <b>bikin gadget</b>"],
+  "Ini baru ronde pertama.", "Al Jazeera, Axios (10 Jul 2026)"))
 
-# 4 IPO
-slides.append(frame(4, """
-<div style="margin-top:130px"><span class="tag">NASDAQ : ANT</span></div>
-<h1 style="font-size:96px;margin-top:30px">IPO terbesar<br><span class="neon">ke-2 sepanjang sejarah</span></h1>
-<h1 class="cyan" style="font-size:170px;margin-top:30px">$61 Miliar</h1>
-<p class="body" style="margin-top:6px">nilai penawaran saham awalnya.</p>
-<div style="display:grid;gap:18px;margin-top:36px">
- <div class="card" style="display:flex;justify-content:space-between;align-items:center;opacity:.75"><span class="val" style="font-size:46px">#1 SpaceX</span><span class="lbl" style="margin:0">JUNI 2026</span></div>
- <div class="card" style="display:flex;justify-content:space-between;align-items:center;border-color:#3ad6ff;box-shadow:0 0 40px rgba(58,214,255,.35)"><span class="val cyan" style="font-size:46px">#2 Anthropic</span><span class="lbl" style="margin:0">NOV 2026</span></div>
-</div>
-<div class="src">Sumber: Renaissance Capital</div>
-"""))
+S.append(content(3, "Konteks", "Orang Apple", "Pindah", "ke OpenAI",
+  "Kenapa Apple panik? Karena talentanya <b>diangkut</b>.",
+  ["<b>400+</b> eks-karyawan Apple kerja di OpenAI (klaim Apple)", "OpenAI beli <b>io</b>, startup Jony Ive, <b>US$6,5 M</b> (2025)", "Jony Ive = desainer legendaris <b>iPhone</b>"],
+  "Talenta adalah senjata.", "Al Jazeera, Axios (Jul 2026)"))
 
-# 5 RUGI
-slides.append(frame(5, """
-<h1 style="font-size:130px;margin-top:150px">Tapi&hellip;<br><span class="neon">masih rugi besar</span></h1>
-<h1 class="red" style="font-size:190px;margin-top:70px">-$80,7 M</h1>
-<p class="body" style="margin-top:20px">rugi bersih di <b>6 bulan pertama 2026</b>.</p>
-<div class="card" style="margin-top:60px"><p style="font-size:34px;line-height:1.45;color:#dbe7fb">Artinya: bangun AI itu <b style="color:#5fb0ff">mahal banget</b>. Server, chip, riset. Investor bayar buat <b style="color:#5fb0ff">masa depan</b>, bukan untung hari ini.</p></div>
-<div class="src">Sumber: ABC News</div>
-"""))
+S.append(content(4, "27 Nov 2026", "OpenAI", "Serang Balik", "pakai 12 gugatan",
+  "Kata OpenAI, ada <b>&ldquo;Karyawan X&rdquo;</b> yang main dua kaki.",
+  ["Gabung OpenAI <b>Des 2025</b>", "Resign <b>2 Juni 2026</b>, setelah ~6 bulan", "Diduga kirim <b>100+ file</b> gadget OpenAI keluar", "Lalu <b>balik kerja</b> lagi di Apple"],
+  "Plot twist-nya di sini.", "Latin Times, AFP via Dawn"))
 
-# 6 FAKTA UNIK
-slides.append(frame(6, """
-<div style="margin-top:130px"><span class="tag">FAKTA UNIK</span></div>
-<h1 style="font-size:120px;margin-top:36px">1 lembar saham<br>= <span class="neon">50,1% suara</span></h1>
-<p class="body" style="margin-top:36px">Founder Anthropic pegang <b>satu saham khusus (Class F)</b> yang isinya mayoritas hak suara. Jadi arah perusahaan tetap di tangan mereka.</p>
-<div class="card" style="margin-top:60px;display:flex;gap:36px;align-items:center">
- <div class="val cyan" style="font-size:120px">5%</div>
- <p style="font-size:32px;line-height:1.4;color:#dbe7fb">saham ditaruh di <b>Public Benefit Fund</b>, dana khusus untuk kepentingan publik.</p>
-</div>
-<div class="src">Sumber: CNBC-TV18 / Yahoo Finance</div>
-"""))
+S.append(content(5, "Tuduhan kedua", "Supplier", "Ditekan", "biar jauhin OpenAI",
+  "Apple dituduh pakai <b>kekuatan bisnisnya</b> ke pabrik.",
+  ["Diminta <b>lapor proyek OpenAI</b> &amp; timnya", "Produksi OpenAI dipindah ke <b>shift malam</b>", "1 pabrik <b>batal kerja sama</b> dengan OpenAI"],
+  "Mainnya di belakang layar.", "Latin Times, AFP via Dawn, BigGo Finance"))
 
-# 7 CTA
-slides.append(frame(7, """
-<h1 style="font-size:130px;margin-top:200px">AI udah bukan<br><span class="neon">tren lagi.</span></h1>
-<p class="body" style="margin-top:40px;font-size:42px">Ini udah jadi <b>industri triliunan dolar.</b></p>
-<div class="card" style="margin-top:70px;border-color:#3ad6ff;box-shadow:0 0 50px rgba(58,214,255,.3)">
- <p style="font-size:44px;line-height:1.35;font-weight:700">Kamu udah pakai AI buat kerja,<br>atau masih <span class="cyan">nonton doang?</span></p>
-</div>
-<h1 style="font-size:70px;margin-top:70px">&darr; Komen <span class="cyan">AI favoritmu</span></h1>
-<p class="body" style="margin-top:20px;font-size:32px;color:#8fb2df">Follow buat update AI tiap minggu.</p>
-""", swipe=False))
+S.append(content(6, "Respons Apple", "Kata Apple", "&ldquo;Pengalihan&rdquo;", "dari kasus kami",
+  "Apple <b>bantah semua</b> tuduhan OpenAI.",
+  ["Semua tuduhan, dari dua pihak, <b>belum terbukti</b>", "Sidang juri dijadwalkan <b>Juli 2027</b>", "Bisa batal kalau mereka <b>damai duluan</b>"],
+  "Ceritanya masih panjang.", "AFP via Dawn, Latin Times"))
+
+S.append(page(7, """
+<div style="position:absolute;left:60px;right:60px;top:330px;text-align:center">
+ <div class="h" style="font-size:104px">Perang AI Pindah</div>
+ <div class="hl" style="font-size:124px;margin:10px 0 0">ke Gadget.</div>
+ <p class="body" style="margin-top:60px;font-size:38px">Kalau OpenAI rilis gadget sendiri,<br>kamu pilih yang mana?</p>
+ <div style="font-weight:700;font-size:44px;color:#c9ccd4;margin-top:70px">Komen</div>
+ <div style="font-weight:900;font-size:94px;letter-spacing:-3px;color:#8fb8ff;margin-top:10px;line-height:1;white-space:nowrap">&ldquo;APPLE&rdquo; / &ldquo;OPENAI&rdquo;</div>
+ <p class="body" style="margin-top:34px;font-size:36px">+ alasannya di kolom komentar</p>
+</div>""", foot="""
+<div style="position:absolute;bottom:62px;left:80px;font-size:27px;color:#7c8190;font-weight:500">Simpan buat nanti &#9733;</div>
+<div style="position:absolute;bottom:62px;right:80px;font-size:27px;color:#7c8190;font-weight:500">Follow @adamalfarisihehe</div>"""))
 
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch(executable_path="/usr/bin/google-chrome")
         pg = await b.new_page(viewport={"width":1080,"height":1350})
-        for i, html in enumerate(slides, 1):
+        for i, html in enumerate(S, 1):
             await pg.set_content(html)
-            await pg.wait_for_timeout(200)
-            await pg.screenshot(path=str(OUT / f"anthropic_ipo_{i:02d}.png"))
+            await pg.wait_for_timeout(300)
+            await pg.screenshot(path=str(OUT / f"{i:02d}.jpg"), type="jpeg", quality=90)
         await b.close()
-
 asyncio.run(main())
 print("ok")
