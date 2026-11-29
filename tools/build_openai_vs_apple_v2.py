@@ -51,7 +51,7 @@ def content(n, lbl, h, hl, sub, body, rows, tl, src):
 
 if PHOTO:
     IMG = base64.b64encode(open(PHOTO, "rb").read()).decode()
-    photo = f'<div style="position:absolute;left:0;top:0;width:1080px;height:940px;background:url(data:image/jpeg;base64,{IMG}) center 25%/cover;filter:saturate(.9) contrast(1.05)"></div>'
+    photo = f'<div style="position:absolute;left:0;top:0;width:1080px;height:940px;background:url(data:image/jpeg;base64,{IMG}) center 25%/cover;filter:brightness(.72) saturate(.85) contrast(1.08)"></div>'
 else:
     photo = """<div style="position:absolute;left:0;top:0;width:1080px;height:940px;background:radial-gradient(520px 420px at 50% 45%,rgba(37,99,235,.38),transparent 72%),linear-gradient(170deg,#0b1a3d,#070b18 65%,#07080b)">
 <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(143,184,255,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(143,184,255,.10) 1px,transparent 1px);background-size:60px 60px"></div>
@@ -60,7 +60,7 @@ else:
 S = []
 # 1 HOOK (foto)
 S.append(page(1, photo + """
-<div style="position:absolute;left:0;top:0;width:1080px;height:960px;background:linear-gradient(180deg,rgba(7,8,11,.7) 0%,rgba(7,8,11,0) 16%,rgba(7,8,11,0) 50%,rgba(7,8,11,.85) 82%,#07080b 100%),linear-gradient(0deg,rgba(37,99,235,.12),rgba(37,99,235,.12))"></div>
+<div style="position:absolute;left:0;top:0;width:1080px;height:960px;background:linear-gradient(180deg,rgba(7,8,11,.9) 0%,rgba(7,8,11,.25) 14%,rgba(7,8,11,0) 30%,rgba(7,8,11,0) 48%,rgba(7,8,11,.8) 78%,#07080b 98%),linear-gradient(0deg,rgba(37,99,235,.12),rgba(37,99,235,.12))"></div>
 <div style="position:absolute;left:70px;right:70px;top:820px;text-align:center">
  <div class="h" style="font-size:118px">OpenAI Gugat</div>
  <div class="hl" style="font-size:132px;margin:10px 0 8px">Balik Apple</div>
