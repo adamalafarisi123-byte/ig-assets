@@ -10,3 +10,4 @@
 - 2026-11-30 | chatgpt-wallet | ChatGPT Kini Bisa Bayar Belanjaan (ChatGPT Wallet, kartu ATM belum bisa) (POSTED)
 - 2026-11-30 | riemann-ai | Misteri Matematika 167 Tahun Dipecahkan AI? (Hipotesis Riemann, Alpöge + Claude) (MENUNGGU APPROVAL)
 - 2026-11-30 | nvidia-setop-asean | Nvidia Tahan Chip AI ke RI + 3 Negara Tetangga (POSTED)
+- 2026-12-01 | ai-injak-rem | Raksasa AI Kompak Ngerem (Anthropic tunda model 6 minggu, OpenAI usul batas superintelligence) (MENUNGGU APPROVAL)
