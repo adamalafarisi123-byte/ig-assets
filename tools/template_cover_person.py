@@ -15,7 +15,7 @@ DMS = [("Rina", "Kak, masih ready?", "2m"), ("Bayu", "Bisa COD ke Bekasi?", "5m"
 
 if CUT:
     img = base64.b64encode(open(CUT, "rb").read()).decode()
-    person = f'<img src="data:image/png;base64,{img}" style="position:absolute;right:-40px;bottom:0;height:900px;z-index:3;filter:drop-shadow(0 30px 50px rgba(0,0,0,.6))">'
+    person = f'<img src="data:image/png;base64,{img}" style="position:absolute;right:-190px;bottom:-150px;height:1060px;z-index:3;filter:drop-shadow(0 0 30px rgba(37,99,235,.45)) drop-shadow(0 30px 50px rgba(0,0,0,.6)) brightness(.95) contrast(1.05)">'
 else:
     person = f"""<svg style="position:absolute;right:20px;bottom:0;z-index:3" width="560" height="860" viewBox="0 0 560 860">
 <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3550"/><stop offset="1" stop-color="#151b2a"/></linearGradient></defs>
@@ -41,7 +41,7 @@ body{{width:1080px;height:1350px;overflow:hidden;background:#07080b;font-family:
 <div style="position:absolute;top:150px;left:0;right:0;text-align:center;z-index:5">
  <div style="font-weight:800;font-size:124px;letter-spacing:-5px;line-height:1">{TITLE1}</div>
  <div class="hl" style="font-size:132px;margin-top:14px">{TITLE_HL}</div>
- <div style="font-weight:800;font-size:56px;letter-spacing:-2px;text-align:right;padding-right:120px;margin-top:6px;color:#d7dae2">{TITLE3}</div>
+ <div style="font-weight:800;font-size:56px;letter-spacing:-2px;text-align:left;padding-left:190px;margin-top:6px;color:#d7dae2">{TITLE3}</div>
 </div>
 
 <!-- panah coretan -->
@@ -58,7 +58,7 @@ body{{width:1080px;height:1350px;overflow:hidden;background:#07080b;font-family:
 <div style="position:absolute;left:470px;top:1090px;width:118px;height:118px;border-radius:30px;background:{BLUE};z-index:6;transform:rotate(10deg);display:flex;align-items:center;justify-content:center;
  font-family:'Lora',serif;font-style:italic;font-weight:700;font-size:58px;box-shadow:0 20px 40px rgba(0,0,0,.5),0 0 40px rgba(37,99,235,.6);border:3px solid rgba(255,255,255,.25)">AI</div>
 <!-- sparkle -->
-<svg style="position:absolute;left:600px;top:560px;z-index:2" width="120" height="120" viewBox="0 0 100 100"><path d="M50 0 C 54 38, 62 46, 100 50 C 62 54, 54 62, 50 100 C 46 62, 38 54, 0 50 C 38 46, 46 38, 50 0 Z" fill="{LIGHT}" opacity=".9"/></svg>
+<svg style="position:absolute;left:575px;top:600px;z-index:2" width="100" height="100" viewBox="0 0 100 100"><path d="M50 0 C 54 38, 62 46, 100 50 C 62 54, 54 62, 50 100 C 46 62, 38 54, 0 50 C 38 46, 46 38, 50 0 Z" fill="{LIGHT}" opacity=".9"/></svg>
 <svg style="position:absolute;left:930px;top:640px;z-index:2" width="50" height="50" viewBox="0 0 100 100"><path d="M50 0 C 54 38, 62 46, 100 50 C 62 54, 54 62, 50 100 C 46 62, 38 54, 0 50 C 38 46, 46 38, 50 0 Z" fill="#fff" opacity=".6"/></svg>
 
 {person}
