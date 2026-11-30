@@ -108,25 +108,6 @@ S.append(page(7, """
 <div style="position:absolute;bottom:62px;left:80px;font-size:27px;color:#7c8190;font-weight:500">Simpan buat nanti &#9733;</div>
 <div style="position:absolute;bottom:62px;right:80px;font-size:27px;color:#7c8190;font-weight:500">Follow @adamalfarisihehe</div>"""))
 
-CARD = base64.b64encode(open("tools/assets/kartu-debit-bca-mastercard.jpg","rb").read()).decode()
-S[4] = page(5, f"""<div style="margin-top:160px">
-<div class="lbl">Cek fakta</div>
-<div style="position:relative;margin-top:28px;height:300px">
- <div style="position:absolute;inset:-30px -10px;background:radial-gradient(closest-side,rgba(37,99,235,.5),transparent);filter:blur(30px)"></div>
- <div style="position:absolute;inset:0;border-radius:28px;border:2px solid rgba(143,184,255,.5);box-shadow:0 30px 70px rgba(0,0,0,.55);background:url(data:image/jpeg;base64,{CARD}) center 48%/cover"></div>
- <div style="position:absolute;inset:0;border-radius:28px;background:linear-gradient(90deg,rgba(7,8,11,.0) 55%,rgba(7,8,11,.35))"></div>
- <div style="position:absolute;right:34px;bottom:34px;transform:rotate(-9deg);border:5px solid #ff4d4d;color:#ff4d4d;background:rgba(7,8,11,.85);font-weight:900;font-size:42px;letter-spacing:4px;padding:8px 24px;border-radius:12px;white-space:nowrap">&#10005; BELUM BISA</div>
-</div>
-<div class="h" style="margin-top:40px;font-size:100px">Kartu ATM?</div>
-<div class="hl" style="font-size:108px;margin:10px 0 6px -14px">Belum Bisa.</div>
-<div class="list" style="margin-top:18px">
- <div class="row" style="padding:17px 0"><span class="k">01</span><span class="t">Cuma pelanggan <b>ChatGPT Pro</b>, di <b>AS</b>, usia 18+</span></div>
- <div class="row" style="padding:17px 0"><span class="k">02</span><span class="t">Cuma kartu <b>terbitan AS</b></span></div>
- <div class="row" style="padding:17px 0"><span class="k">03</span><span class="t">Kartu <b>debit belum didukung</b> (laporan KuCoin)</span></div>
-</div>
-<div class="tl" style="margin-top:26px">Indonesia? Belum ada jadwal.</div></div>
-<div class="src">Sumber: LabForty (25 Nov), KuCoin (18 Nov 2026, kutip dok. OpenAI)</div>""")
-
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch(executable_path="/usr/bin/google-chrome")
