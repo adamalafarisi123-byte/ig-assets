@@ -7,3 +7,4 @@
 - 2026-11-29 | tidal-hapus-lagu-ai | Tidal Hapus 29 Juta Lagu AI (POSTED)
 - 2026-11-29 | carousel-6-menit-claude | Bikin Carousel cuma 6 Menit pake Claude (POSTED)
 - 2026-11-30 | ai-belanja-black-friday | Pembeli dari Chatbot AI 68% Lebih Rajin Checkout (POSTED)
+- 2026-11-30 | chatgpt-wallet | ChatGPT Kini Bisa Bayar Belanjaan (ChatGPT Wallet, kartu ATM belum bisa) (MENUNGGU APPROVAL)
