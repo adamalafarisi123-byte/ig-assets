@@ -13,4 +13,4 @@
 - 2026-12-01 | ai-injak-rem | Raksasa AI Kompak Ngerem (Anthropic tunda model 6 minggu, OpenAI usul batas superintelligence) (POSTED)
 - 2026-12-01 | cursor-grok-build | Cursor Resmi Jadi Grok Build (dibeli SpaceX US$60 M) (POSTED)
 - 2026-12-01 | softbank-nyesel-nvda | Bos SoftBank Nangis Jual $NVDA, Abis Dijual Naik 5.000% (POSTED)
-- 2026-12-01 | google-stop-latih-ai | Riwayat Google-mu Dipakai Buat Latih AI (setting opt-out baru) (MENUNGGU APPROVAL)
+- 2026-12-01 | google-stop-latih-ai | Riwayat Google-mu Dipakai Buat Latih AI (setting opt-out baru) (POSTED)
