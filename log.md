@@ -11,4 +11,4 @@
 - 2026-11-30 | riemann-ai | Misteri Matematika 167 Tahun Dipecahkan AI? (Hipotesis Riemann, Alpöge + Claude) (MENUNGGU APPROVAL)
 - 2026-11-30 | nvidia-setop-asean | Nvidia Tahan Chip AI ke RI + 3 Negara Tetangga (POSTED)
 - 2026-12-01 | ai-injak-rem | Raksasa AI Kompak Ngerem (Anthropic tunda model 6 minggu, OpenAI usul batas superintelligence) (POSTED)
-- 2026-12-01 | cursor-grok-build | Cursor Resmi Jadi Grok Build (dibeli SpaceX US$60 M) (MENUNGGU APPROVAL)
+- 2026-12-01 | cursor-grok-build | Cursor Resmi Jadi Grok Build (dibeli SpaceX US$60 M) (POSTED)
