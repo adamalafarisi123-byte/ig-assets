@@ -12,3 +12,4 @@
 - 2026-11-30 | nvidia-setop-asean | Nvidia Tahan Chip AI ke RI + 3 Negara Tetangga (POSTED)
 - 2026-12-01 | ai-injak-rem | Raksasa AI Kompak Ngerem (Anthropic tunda model 6 minggu, OpenAI usul batas superintelligence) (POSTED)
 - 2026-12-01 | cursor-grok-build | Cursor Resmi Jadi Grok Build (dibeli SpaceX US$60 M) (POSTED)
+- 2026-12-01 | softbank-nyesel-nvda | Bos SoftBank Nangis Jual $NVDA, Abis Dijual Naik 5.000% (POSTED)
