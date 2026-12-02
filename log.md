@@ -15,3 +15,4 @@
 - 2026-12-01 | softbank-nyesel-nvda | Bos SoftBank Nangis Jual $NVDA, Abis Dijual Naik 5.000% (POSTED)
 - 2026-12-01 | google-stop-latih-ai | Riwayat Google-mu Dipakai Buat Latih AI (setting opt-out baru) (POSTED)
 - 2026-12-02 | gemini-harga-naik-2x | Harga Gemini API Naik 2x Lipat Mulai 1 Desember (POSTED)
+- 2026-12-02 | siri-ai-dijatah | Jatah Siri AI Gratisan Dipangkas 320 → 20 (iOS 27.3 beta) (MENUNGGU APPROVAL)
