@@ -16,7 +16,7 @@
 - 2026-12-01 | google-stop-latih-ai | Riwayat Google-mu Dipakai Buat Latih AI (setting opt-out baru) (POSTED)
 - 2026-12-02 | gemini-harga-naik-2x | Harga Gemini API Naik 2x Lipat Mulai 1 Desember (POSTED)
 - 2026-12-02 | siri-ai-dijatah | Jatah Siri AI Gratisan Dipangkas 320 → 20 (iOS 27.3 beta) (MENUNGGU APPROVAL)
-- 2026-12-02 | meta-muse-charm | Meta Jual AI Gantungan Kunci $299 (Muse Charm) (MENUNGGU APPROVAL)
+- 2026-12-02 | meta-muse-charm | Meta Jual AI Gantungan Kunci $299 (Muse Charm) (POSTED)
 - 2026-12-03 | instagram-label-ai | Instagram Batasi Konten AI Realistis Tanpa Label (MENUNGGU APPROVAL)
 - 2026-12-03 | gemini-tasks-gratis | Agen AI Gemini (Tasks) Sekarang Gratis (MENUNGGU APPROVAL)
 - 2026-12-03 | characterai-lelang-chat | Perusahaan AI Bangkrut, Chat Penggunanya Ikut Dilelang (Character.AI) (MENUNGGU APPROVAL)
