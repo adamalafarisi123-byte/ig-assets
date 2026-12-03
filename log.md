@@ -18,3 +18,4 @@
 - 2026-12-02 | siri-ai-dijatah | Jatah Siri AI Gratisan Dipangkas 320 → 20 (iOS 27.3 beta) (MENUNGGU APPROVAL)
 - 2026-12-02 | meta-muse-charm | Meta Jual AI Gantungan Kunci $299 (Muse Charm) (MENUNGGU APPROVAL)
 - 2026-12-03 | instagram-label-ai | Instagram Batasi Konten AI Realistis Tanpa Label (MENUNGGU APPROVAL)
+- 2026-12-03 | gemini-tasks-gratis | Agen AI Gemini (Tasks) Sekarang Gratis (MENUNGGU APPROVAL)
