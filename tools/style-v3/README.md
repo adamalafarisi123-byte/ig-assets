@@ -13,8 +13,9 @@ Referensi lengkap: carousel `2026-12-01-softbank-nyesel-nvda` (8 slide). File `0
 - Footer: "Geser →" kanan bawah (panah biru); keterangan/sumber kecil abu kiri bawah.
 - Tanpa emoji, tanpa glow neon/grid.
 
-## Slide 1 (foto)
-Foto full-bleed di atas (tinggi ~715px area, foto 600px, object-fit cover), gradasi ke `#0A0B10` di bawah; counter & handle di atas foto pakai kotak gelap transparan. Di bawahnya (naik -90px menimpa gradasi): pill outline biru "CERITA … · $TICKER" / label topik, judul Inter Black 72–80px dengan highlight biru uppercase di akhir, subjudul abu 30px, footer kiri tagline + "Geser →" kanan.
+## Slide 1 (foto) — teks besar (permintaan Adam, 2026-12-04)
+Foto full-bleed di atas (area 640px, foto 520px, object-fit cover), gradasi ke `#0A0B10` di bawah; counter & handle (30px) di atas foto pakai kotak gelap transparan. Di bawahnya (naik -90px menimpa gradasi, padding 0 80px 64px): pill outline biru 30px "CERITA … · $TICKER" / label topik, judul Inter Black **94px** line-height 1.22 dengan highlight biru uppercase di akhir, subjudul **40px** `#D5D8E0`, footer 34px: tagline kiri + "Geser →" kanan.
+Jaga judul maks 4 baris dan subjudul maks 2 baris. Kalau kepanjangan, pendekkan copy-nya, jangan kecilkan font.
 
 ## Slide terakhir (CTA)
 Judul pertanyaan + highlight, ajakan komen, kotak biru solid "Follow @adamalfarisihehe", baris "Simpan post ini & kirim ke temen…", sumber kecil di bawah.
