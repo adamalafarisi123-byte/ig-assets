@@ -21,3 +21,4 @@
 - 2026-12-03 | gemini-tasks-gratis | Agen AI Gemini (Tasks) Sekarang Gratis (MENUNGGU APPROVAL)
 - 2026-12-03 | characterai-lelang-chat | Perusahaan AI Bangkrut, Chat Penggunanya Ikut Dilelang (Character.AI) (MENUNGGU APPROVAL)
 - 2026-12-04 | wef-kerja-2032 | 217 Juta Kerjaan Baru, Tapi 1 dari 7 Ketinggalan (WEF Future of Jobs 2027) (MENUNGGU APPROVAL)
+- 2026-12-04 | bitcoin-ai-enkripsi | Bitcoin Ambrol 12% Gara-gara AI? (peringatan NSA soal kriptografi) (MENUNGGU APPROVAL)
