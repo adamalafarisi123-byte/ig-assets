@@ -23,3 +23,4 @@
 - 2026-12-04 | wef-kerja-2032 | 217 Juta Kerjaan Baru, Tapi 1 dari 7 Ketinggalan (WEF Future of Jobs 2027) (MENUNGGU APPROVAL)
 - 2026-12-04 | bitcoin-ai-enkripsi | Bitcoin Ambrol 12% Gara-gara AI? (peringatan NSA soal kriptografi) (MENUNGGU APPROVAL)
 - 2026-12-04 | google-live-translate | Orang Ngomong Asing, Kamu Dengar Bahasa Indonesia (Gemini 4 Live Translate) (MENUNGGU APPROVAL)
+- 2026-12-05 | microsoft-buyout-60rb | Microsoft Tawarin 60.000 Karyawan Buat Resign (Voluntary Exit Offer) (MENUNGGU APPROVAL)
