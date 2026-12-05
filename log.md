@@ -24,3 +24,4 @@
 - 2026-12-04 | bitcoin-ai-enkripsi | Bitcoin Ambrol 12% Gara-gara AI? (peringatan NSA soal kriptografi) (MENUNGGU APPROVAL)
 - 2026-12-04 | google-live-translate | Orang Ngomong Asing, Kamu Dengar Bahasa Indonesia (Gemini 4 Live Translate) (MENUNGGU APPROVAL)
 - 2026-12-05 | microsoft-buyout-60rb | Microsoft Tawarin 60.000 Karyawan Buat Resign (Voluntary Exit Offer) (MENUNGGU APPROVAL)
+- 2026-12-05 | gallup-ai-ngecek-ulang | Pakai AI Biar Cepat, Malah Sibuk Ngecek Ulang (survei Gallup) (MENUNGGU APPROVAL)
