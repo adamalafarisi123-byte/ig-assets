@@ -6,7 +6,7 @@ D = '2026-12-05-saham-ai-openai'
 os.makedirs(D, exist_ok=True)
 T = 8
 HL = lambda s: f'<span style="background:#2F6BFF;color:#fff;font-weight:900;text-transform:uppercase;letter-spacing:-0.04em;padding:2px 18px 6px;border-radius:10px;box-shadow:inset 0 3px 0 rgba(255,255,255,.22),inset 0 -4px 0 rgba(0,0,0,.18);text-shadow:0 3px 8px rgba(0,0,0,.35);-webkit-box-decoration-break:clone;box-decoration-break:clone">{s}</span>'
-GESER = '<span style="font-size:28px;font-weight:600">Geser <span style="color:#2F6BFF">→</span></span>'
+GESER = '<span style="font-size:28px;font-weight:600;color:#F4F5F8">Geser <span style="color:#2F6BFF">→</span></span>'
 HEAD = '<!doctype html><html lang="id"><head><meta charset="utf-8"><style>body{margin:0}</style></head><body>'
 BASE = 'width:1080px;height:1350px;box-sizing:border-box;background:#0A0B10;color:#F4F5F8;font-family:Inter,sans-serif;display:flex;flex-direction:column;overflow:hidden'
 def H(t, s=80): return f'<h2 style="margin:0;font-size:{s}px;line-height:1.18;font-weight:900;letter-spacing:-0.035em">{t}</h2>'
@@ -50,7 +50,7 @@ def row(a, b, main=False):
     return (f'<div style="display:flex;justify-content:space-between;align-items:center;background:#12141B;border:{"2px solid #2F6BFF" if main else "1px solid #23262F"};border-radius:20px;padding:30px 38px">'
             f'<span style="font-size:36px;font-weight:700">{a}</span>' + big(b, 60, '#2F6BFF' if main else '#F4F5F8') + '</div>')
 s.append(slide(4, H(f'Pasar langsung {HL("kebakaran")}')
-  + '<div style="display:flex;flex-direction:column;gap:18px">' + row('Nvidia ($NVDA)', '−7,8%', True) + row('SoftBank (Jepang)', '~−7%') + row('Kospi (Korea)', '−5%') + row('Nasdaq', '−2,4%') + '</div>'
+  + '<div style="display:flex;flex-direction:column;gap:18px">' + row('Nvidia ($NVDA)', '−7,8%', True) + row('SoftBank (Jepang)', '−7%') + row('Kospi (Korea)', '−5%') + row('Nasdaq', '−2,4%') + '</div>'
   + P('Catatan: hari itu juga ada sentimen lain, termasuk Nvidia yang menunda laporan keuangannya. Jadi bukan cuma satu penyebab.', 30, '#A9AEBB'), 'Penutupan 4 Des 2026. Sumber: Yahoo Finance, The Next Web'))
 s.append(slide(5, H(f'Kenapa satu startup bisa {HL("goyang pasar?")}')
   + card(lab('KOMITMEN KOMPUTASI OPENAI SAMPAI 2030') + big('~US$750 M', 120) + '<span style="font-size:32px;color:#A9AEBB">sekitar US$750 miliar, menurut laporan WSJ</span>', True)
