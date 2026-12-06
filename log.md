@@ -27,3 +27,4 @@
 - 2026-12-05 | gallup-ai-ngecek-ulang | Pakai AI Biar Cepat, Malah Sibuk Ngecek Ulang (survei Gallup) (MENUNGGU APPROVAL)
 - 2026-12-05 | saham-ai-openai | Satu Laporan, Saham AI Langsung Rontok (pendapatan OpenAI di bawah target, Nvidia -7,8%) (POSTED)
 - 2026-12-06 | youtube-lagu-ai | Jatah Duit Lagu Full AI di YouTube Resmi Dicoret (MENUNGGU APPROVAL)
+- 2026-12-06 | goldman-phk-ai | 208.000 Kena PHK Gara-gara AI, Tapi Ada 319.000 Kerjaan Baru (Goldman Sachs) (MENUNGGU APPROVAL)
