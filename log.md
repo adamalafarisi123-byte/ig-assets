@@ -29,3 +29,4 @@
 - 2026-12-06 | youtube-lagu-ai | Jatah Duit Lagu Full AI di YouTube Resmi Dicoret (MENUNGGU APPROVAL)
 - 2026-12-06 | goldman-phk-ai | 208.000 Kena PHK Gara-gara AI, Tapi Ada 319.000 Kerjaan Baru (Goldman Sachs) (MENUNGGU APPROVAL)
 - 2026-12-06 | ebay-larang-mainan-ai | Mainan Anak Berchatbot AI Dilarang di eBay (MENUNGGU APPROVAL)
+- 2026-12-07 | ey-agen-ai-gagal | 99% Perusahaan Pakai Agen AI Pernah Hampir Zonk (survei EY) (MENUNGGU APPROVAL)
