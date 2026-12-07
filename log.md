@@ -30,3 +30,4 @@
 - 2026-12-06 | goldman-phk-ai | 208.000 Kena PHK Gara-gara AI, Tapi Ada 319.000 Kerjaan Baru (Goldman Sachs) (MENUNGGU APPROVAL)
 - 2026-12-06 | ebay-larang-mainan-ai | Mainan Anak Berchatbot AI Dilarang di eBay (MENUNGGU APPROVAL)
 - 2026-12-07 | ey-agen-ai-gagal | 99% Perusahaan Pakai Agen AI Pernah Hampir Zonk (survei EY) (MENUNGGU APPROVAL)
+- 2026-12-07 | fbi-artex-hacking-ai | Tool Hacking AI Dihapus, Malah Makin Nyebar (peringatan FBI soal ARTEX) (MENUNGGU APPROVAL)
