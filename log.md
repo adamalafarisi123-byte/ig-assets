@@ -34,3 +34,4 @@
 - 2026-12-07 | etsy-latih-ai | Seller Etsy Kompak Tutup Toko Gara-gara AI (aturan latih AI berlaku 16 Des) (MENUNGGU APPROVAL)
 - 2026-12-08 | chatgpt-iklan-3m | Iklan ChatGPT Tembus $3 M, dari 1 Hari Doang (run rate Cyber Monday, CFO OpenAI) (POSTED)
 - 2026-12-08 | elevenlabs-edit-video | Edit Video Cukup Ngetik, Tanpa Geser Klip (ElevenLabs Flows: timeline + Flows Agent + Voice Design) (MENUNGGU APPROVAL)
+- 2026-12-08 | claude-diagnosa-mobil | Rekam Suara Mobil 2 Menit, AI Tahu Rusaknya (Claude Opus 5.5 tebak wheel bearing, montir konfirmasi) (MENUNGGU APPROVAL)
