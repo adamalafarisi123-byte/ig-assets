@@ -32,4 +32,4 @@
 - 2026-12-07 | ey-agen-ai-gagal | 99% Perusahaan Pakai Agen AI Pernah Hampir Zonk (survei EY) (MENUNGGU APPROVAL)
 - 2026-12-07 | fbi-artex-hacking-ai | Tool Hacking AI Dihapus, Malah Makin Nyebar (peringatan FBI soal ARTEX) (MENUNGGU APPROVAL)
 - 2026-12-07 | etsy-latih-ai | Seller Etsy Kompak Tutup Toko Gara-gara AI (aturan latih AI berlaku 16 Des) (MENUNGGU APPROVAL)
-- 2026-12-08 | chatgpt-iklan-3m | Iklan ChatGPT Tembus $3 M, dari 1 Hari Doang (run rate Cyber Monday, CFO OpenAI) (MENUNGGU APPROVAL)
+- 2026-12-08 | chatgpt-iklan-3m | Iklan ChatGPT Tembus $3 M, dari 1 Hari Doang (run rate Cyber Monday, CFO OpenAI) (POSTED)
