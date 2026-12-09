@@ -36,3 +36,4 @@
 - 2026-12-08 | elevenlabs-edit-video | Edit Video Cukup Ngetik, Tanpa Geser Klip (ElevenLabs Flows: timeline + Flows Agent + Voice Design) (MENUNGGU APPROVAL)
 - 2026-12-08 | claude-diagnosa-mobil | Rekam Suara Mobil 2 Menit, AI Tahu Rusaknya (Claude Opus 5.5 tebak wheel bearing, montir konfirmasi) (MENUNGGU APPROVAL)
 - 2026-12-09 | nano-banana-3 | Edit 1 Objek di Foto, Sisanya Nggak Kesentuh (Google Nano Banana 3: layer, background transparan, 8K) (MENUNGGU APPROVAL)
+- 2026-12-09 | chatgpt-dotmail | Asisten AI ChatGPT Kini Punya Email Sendiri (ChatGPT Dots + Dotmail, bisa reply-all tanpa approval) (MENUNGGU APPROVAL)
