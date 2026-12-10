@@ -34,7 +34,7 @@ def quote(t, who, s=50):
 
 slides = {}
 if PHOTO:
-    photo = f'<img src="{os.path.abspath(PHOTO)}" style="width:1080px;height:520px;object-fit:cover;object-position:center 45%;display:block">'
+    photo = f'<img src="{os.path.abspath(PHOTO)}" style="width:1080px;height:520px;object-fit:cover;object-position:center 40%;display:block">'
 else:
     photo = ('<div style="width:1080px;height:520px;background:#1C1F28;display:flex;align-items:center;justify-content:center;'
              'font-size:44px;font-weight:800;letter-spacing:0.12em;color:#4A5060">FOTO MENYUSUL</div>')
