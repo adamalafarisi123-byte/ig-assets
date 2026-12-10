@@ -38,4 +38,4 @@
 - 2026-12-09 | nano-banana-3 | Edit 1 Objek di Foto, Sisanya Nggak Kesentuh (Google Nano Banana 3: layer, background transparan, 8K) (MENUNGGU APPROVAL)
 - 2026-12-09 | chatgpt-dotmail | Asisten AI ChatGPT Kini Punya Email Sendiri (ChatGPT Dots + Dotmail, bisa reply-all tanpa approval) (MENUNGGU APPROVAL)
 - 2026-12-09 | canva-cora | Canva Rilis Cora, Satu Agen AI buat Semua Format (POSTED)
-- 2026-12-10 | alibaba-happywan | Video AI 45 Detik, Sekali Generate (Alibaba HappyWan: suara+dialog, 70 referensi, ±$9 per video 1080p) (MENUNGGU APPROVAL)
+- 2026-12-10 | alibaba-happywan | Video AI 45 Detik, Sekali Generate (Alibaba HappyWan: suara+dialog, 70 referensi, ±$9 per video 1080p) (POSTED)
