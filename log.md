@@ -39,3 +39,4 @@
 - 2026-12-09 | chatgpt-dotmail | Asisten AI ChatGPT Kini Punya Email Sendiri (ChatGPT Dots + Dotmail, bisa reply-all tanpa approval) (MENUNGGU APPROVAL)
 - 2026-12-09 | canva-cora | Canva Rilis Cora, Satu Agen AI buat Semua Format (POSTED)
 - 2026-12-10 | alibaba-happywan | Video AI 45 Detik, Sekali Generate (Alibaba HappyWan: suara+dialog, 70 referensi, ±$9 per video 1080p) (POSTED)
+- 2026-12-11 | nvidia-gaji-1-dolar | Gaji Bos Nvidia Dipotong Jadi $1 Setahun (10-Q telat: probe SEC/DOJ/Commerce, saham -43%, pendapatan $115,8 M) (MENUNGGU APPROVAL)
