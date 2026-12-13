@@ -16,13 +16,19 @@ def quote(q, by): return (f'<div style="display:flex;flex-direction:column;gap:1
                           f'<span style="font-size:26px;color:#8A90A0">{by}</span></div>')
 
 if PHOTO:
-    img = f'<img src="file://{PHOTO}" style="width:1080px;height:520px;object-fit:cover;object-position:center 30%;display:block">'
+    # tambah ruang di atas (tarik baris teratas jendela) supaya kepalan tangan nggak ketutup counter/handle
+    from PIL import Image
+    im = Image.open(PHOTO).convert('RGB'); w, h = im.size; pad = round(h * 0.075)
+    canvas = Image.new('RGB', (w, h + pad))
+    canvas.paste(im.crop((0, 0, w, 1)).resize((w, pad)), (0, 0)); canvas.paste(im, (0, pad))
+    canvas.save(os.path.join(OUT, '_foto.png'))
+    img = f'<img src="file://{OUT}/_foto.png" style="width:1080px;height:520px;object-fit:cover;object-position:center top;display:block">'
 else:
     img = ('<div style="width:1080px;height:520px;background:#1C1F28;display:flex;align-items:center;justify-content:center;'
            'font-size:44px;font-weight:800;letter-spacing:.1em;color:#6B7182">FOTO MENYUSUL</div>')
 chip = 'background:rgba(10,11,16,.6);padding:8px 16px;border-radius:8px'
 s1 = (f'{HEAD}<div style="{BASE};position:relative"><div style="position:relative;width:1080px;height:640px;flex-shrink:0">{img}'
-      '<div style="position:absolute;left:0;right:0;top:240px;height:281px;background:linear-gradient(to bottom,rgba(10,11,16,0),#0A0B10)"></div>'
+      '<div style="position:absolute;left:0;right:0;top:340px;height:181px;background:linear-gradient(to bottom,rgba(10,11,16,0),#0A0B10)"></div>'
       f'<div style="position:absolute;top:64px;left:80px;right:80px;display:flex;justify-content:space-between;font-size:30px;font-weight:600;color:#FFF"><span style="{chip}">01 / {N:02d}</span><span style="{chip}">@adamalfarisihehe</span></div></div>'
       '<div style="flex-grow:1;margin-top:-90px;position:relative;padding:0 80px 64px;display:flex;flex-direction:column;gap:26px">'
       '<div style="align-self:flex-start;font-size:30px;font-weight:700;letter-spacing:.12em;background:#0A0B10;border:2px solid #2F6BFF;border-radius:999px;padding:10px 24px">EKSPERIMEN AI · BISNIS</div>'
@@ -72,5 +78,5 @@ page(8, h2(f'Berani kasih AI {hl("pegang modalmu?")}', 96)
 for i, html in enumerate(slides, 1):
     open(f'{OUT}/{i:02d}.html', 'w').write(html)
 subprocess.run([sys.executable, f'{ROOT}/tools/render_html.py', OUT], check=True)
-for f in glob.glob(f'{OUT}/*.html'):
+for f in glob.glob(f'{OUT}/*.html') + glob.glob(f'{OUT}/_foto.png'):
     os.remove(f)
