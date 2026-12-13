@@ -41,3 +41,4 @@
 - 2026-12-10 | alibaba-happywan | Video AI 45 Detik, Sekali Generate (Alibaba HappyWan: suara+dialog, 70 referensi, ±$9 per video 1080p) (POSTED)
 - 2026-12-11 | nvidia-gaji-1-dolar | Gaji Bos Nvidia Dipotong Jadi $1 Setahun (10-Q telat: probe SEC/DOJ/Commerce, saham -43%, pendapatan $115,8 M) (POSTED)
 - 2026-12-12 | meta-edits-plus | Rival CapCut dari Meta Kini Ada Paket Berbayar (Edits Cloud 10 GB gratis, Edits Plus $4,99/bln 200 GB) (POSTED)
+- 2026-12-13 | ai-bisnis-rugi | AI Dikasih Modal Buat Bisnis, Rugi Semua (Andon Labs Make Me a Million-Bench: 15 bisnis, omzet ±$826) (MENUNGGU APPROVAL)
