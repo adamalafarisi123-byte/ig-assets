@@ -43,3 +43,4 @@
 - 2026-12-12 | meta-edits-plus | Rival CapCut dari Meta Kini Ada Paket Berbayar (Edits Cloud 10 GB gratis, Edits Plus $4,99/bln 200 GB) (POSTED)
 - 2026-12-13 | ai-bisnis-rugi | AI Dikasih Modal Buat Bisnis, Rugi Semua (Andon Labs Make Me a Million-Bench: 15 bisnis, omzet ±$826) (POSTED)
 - 2026-12-14 | chatgpt-nonton-video | ChatGPT Sekarang Bisa Nonton Videomu (GPT-6.3 Astra: analisis video & audio di Work/Codex, paket berbayar) (MENUNGGU APPROVAL)
+- 2026-12-15 | survei-claude-490rb | Negara Kaya Minta AI Aman, Negara Miskin Minta AI Murah (survei Anthropic 490.074 pengguna Claude, 180 negara) (MENUNGGU APPROVAL)
