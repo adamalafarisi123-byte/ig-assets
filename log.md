@@ -46,4 +46,4 @@
 - 2026-12-15 | survei-claude-490rb | Negara Kaya Minta AI Aman, Negara Miskin Minta AI Murah (survei Anthropic 490.074 pengguna Claude, 180 negara) (POSTED)
 - 2026-12-16 | google-ai-studio-10-app | Google Kasih 10 App Online Gratis (AI Studio: jatah publish naik dari 2 jadi 10, tanpa akun billing, analytics + database viewer) (POSTED)
 - 2026-12-17 | gemini-live-1 | Google Bikin AI yang Ngobrolnya Kayak Orang (Gemini Live 1 di app, Live Duplex 1 buat developer) (POSTED)
-- 2026-12-18 | openai-skydive | ChatGPT Kini Bisa Kontrol Laptopmu Pakai Suara (OpenAI Skydive: klaim 10x lebih cepat, mulai $100/bln, jatah 5 jam/minggu, Mac saja) (MENUNGGU APPROVAL)
+- 2026-12-18 | openai-skydive | ChatGPT Kini Bisa Kontrol Laptopmu Pakai Suara (OpenAI Skydive: klaim 10x lebih cepat, mulai $100/bln, jatah 5 jam/minggu, Mac saja) (POSTED)
