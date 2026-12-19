@@ -47,3 +47,4 @@
 - 2026-12-16 | google-ai-studio-10-app | Google Kasih 10 App Online Gratis (AI Studio: jatah publish naik dari 2 jadi 10, tanpa akun billing, analytics + database viewer) (POSTED)
 - 2026-12-17 | gemini-live-1 | Google Bikin AI yang Ngobrolnya Kayak Orang (Gemini Live 1 di app, Live Duplex 1 buat developer) (POSTED)
 - 2026-12-18 | openai-skydive | ChatGPT Kini Bisa Kontrol Laptopmu Pakai Suara (OpenAI Skydive: klaim 10x lebih cepat, mulai $100/bln, jatah 5 jam/minggu, Mac saja) (POSTED)
+- 2026-12-19 | bot-lebihi-manusia | Hampir 6 dari 10 Kunjungan Web Itu Bukan Manusia (Cloudflare: bot 59,8% request HTML, +94% vs manusia +27%) (MENUNGGU APPROVAL)
