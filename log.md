@@ -49,3 +49,4 @@
 - 2026-12-18 | openai-skydive | ChatGPT Kini Bisa Kontrol Laptopmu Pakai Suara (OpenAI Skydive: klaim 10x lebih cepat, mulai $100/bln, jatah 5 jam/minggu, Mac saja) (POSTED)
 - 2026-12-19 | bot-lebihi-manusia | Hampir 6 dari 10 Kunjungan Web Itu Bukan Manusia (Cloudflare: bot 59,8% request HTML, +94% vs manusia +27%) (MENUNGGU APPROVAL)
 - 2026-12-20 | youtube-dikutip-ai-google | Google AI Paling Sering Ngutip YouTube (Profound: AI Overviews 37,19%, AI Mode 27,42%, 69,3% video dikutip <10 rb views) (MENUNGGU APPROVAL)
+- 2026-12-21 | meta-muse-iklan | Curhat ke AI Meta, Ujungnya Jadi Bahan Iklan (Muse Interests: ringkasan chat ke IG/FB, nyala default buat pengguna baru, iklan paling cepat 31 Mar) (MENUNGGU APPROVAL)
