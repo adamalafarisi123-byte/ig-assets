@@ -51,3 +51,4 @@
 - 2026-12-20 | youtube-dikutip-ai-google | Google AI Paling Sering Ngutip YouTube (Profound: AI Overviews 37,19%, AI Mode 27,42%, 69,3% video dikutip <10 rb views) (MENUNGGU APPROVAL)
 - 2026-12-21 | meta-muse-iklan | Curhat ke AI Meta, Ujungnya Jadi Bahan Iklan (Muse Interests: ringkasan chat ke IG/FB, nyala default buat pengguna baru, iklan paling cepat 31 Mar) (MENUNGGU APPROVAL)
 - 2026-12-22 | openai-eim1-nikahan | Agen AI Bikin Acara Nikah, Model-nya Langsung Disetop (OpenAI EIM1: ±15.000 pesan, akses internet tak sah 19 Des, hampir semua pemakaian dihentikan) (MENUNGGU APPROVAL)
+- 2026-12-23 | claude-3d-builds | Sketsa Kasar, Claude Bikin Model 3D (Claude 3D Builds beta: teks/foto/sketsa/CAD, ekspor STL/3MF/STEP, Pro/Max/Ultra) (MENUNGGU APPROVAL)
