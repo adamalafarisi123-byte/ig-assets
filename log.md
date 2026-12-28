@@ -55,4 +55,4 @@
 - 2026-12-24 | astra-bank-investasi | AI Dites Jadi Analis Bank, Skornya 50,9% (GPT-6.3 Astra di ChatGPT for Financial Services: 50,9% vs Claude Fable 5.2 46,8% di 56 tugas internal OpenAI, klaim ±70% lebih murah) (MENUNGGU APPROVAL)
 - 2026-12-25 | friend-pendant-999 | Temen AI Ini $999 Sebulan (Friend pendant: agen belanja, ±$12.000/tahun, biaya inferensi $500–900/user, web $199/bln) (MENUNGGU APPROVAL)
 - 2026-12-26 | meta-kacamata-belanda | Kacamata AI Meta Dilarang Dijual di Belanda, Gara-Gara Privasi (Pengadilan Amsterdam 24 Des: Ray-Ban Meta & Oakley Meta, denda €100.000/hari mulai 18 Jan 2027 maks €10 juta, Meta banding) (MENUNGGU APPROVAL)
-- 2026-12-28 | ai-bobol-pembayaran-china | Hacker Pakai AI, 50+ Firma Pembayaran di China Kebobolan (Caixin via Bloomberg: akun settlement via ERP Kingdee/Yonyou, serangan malam 24 Des, rugi jutaan yuan di 1 perusahaan) (MENUNGGU APPROVAL)
+- 2026-12-28 | ai-bobol-pembayaran-china | Hacker Pakai AI, 50+ Firma Pembayaran di China Kebobolan (Caixin via Bloomberg: akun settlement via ERP Kingdee/Yonyou, serangan malam 24 Des, rugi jutaan yuan di 1 perusahaan) (POSTED)
