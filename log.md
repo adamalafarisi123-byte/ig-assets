@@ -56,3 +56,4 @@
 - 2026-12-25 | friend-pendant-999 | Temen AI Ini $999 Sebulan (Friend pendant: agen belanja, ±$12.000/tahun, biaya inferensi $500–900/user, web $199/bln) (MENUNGGU APPROVAL)
 - 2026-12-26 | meta-kacamata-belanda | Kacamata AI Meta Dilarang Dijual di Belanda, Gara-Gara Privasi (Pengadilan Amsterdam 24 Des: Ray-Ban Meta & Oakley Meta, denda €100.000/hari mulai 18 Jan 2027 maks €10 juta, Meta banding) (MENUNGGU APPROVAL)
 - 2026-12-28 | ai-bobol-pembayaran-china | Hacker Pakai AI, 50+ Firma Pembayaran di China Kebobolan (Caixin via Bloomberg: akun settlement via ERP Kingdee/Yonyou, serangan malam 24 Des, rugi jutaan yuan di 1 perusahaan) (POSTED)
+- 2026-12-29 | bbva-sandi-agen-ai | Sandi Bank Dipakai AI? Kamu yang Rugi (BBVA larang nasabah kasih password ke agen AI, berlaku 24 Feb 2027; klausul: BBVA tak tanggung keputusan/error agen AI pihak ketiga; HSBC 16 Des, Wells Fargo 24 Nov) (MENUNGGU APPROVAL)
